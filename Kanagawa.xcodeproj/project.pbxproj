@@ -1,0 +1,370 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 63;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		180529EA2EA4E91B00FB68A7 /* IndexSlide.swift in Sources */ = {isa = PBXBuildFile; fileRef = 180529E92EA4E91B00FB68A7 /* IndexSlide.swift */; };
+		185737D82EA4D06F00913E6B /* TitleSlide.swift in Sources */ = {isa = PBXBuildFile; fileRef = 185737D72EA4D06F00913E6B /* TitleSlide.swift */; };
+		185737DA2EA4DDF100913E6B /* LargeTextSlide.swift in Sources */ = {isa = PBXBuildFile; fileRef = 185737D92EA4DDF100913E6B /* LargeTextSlide.swift */; };
+		185737DC2EA4E16900913E6B /* UsersSlide.swift in Sources */ = {isa = PBXBuildFile; fileRef = 185737DB2EA4E16900913E6B /* UsersSlide.swift */; };
+		40E180A0F0D31DFACFBE2980 /* KanagawaApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC8F57EF3A13C067FF9798AA /* KanagawaApp.swift */; };
+		4B69BBFEF2A525875B1106EF /* SlideConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7428BC704B6DA885826F1F /* SlideConfiguration.swift */; };
+		9466558E3CB92B02EE9126DE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B351197056B6E38B66A0D2DE /* Assets.xcassets */; };
+		BEB841D0EAD47FCCEA460CE1 /* SlideKit in Frameworks */ = {isa = PBXBuildFile; productRef = EBC08C4AFB9355011F8D51E2 /* SlideKit */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		180529E92EA4E91B00FB68A7 /* IndexSlide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IndexSlide.swift; sourceTree = "<group>"; };
+		185737D72EA4D06F00913E6B /* TitleSlide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TitleSlide.swift; sourceTree = "<group>"; };
+		185737D92EA4DDF100913E6B /* LargeTextSlide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LargeTextSlide.swift; sourceTree = "<group>"; };
+		185737DB2EA4E16900913E6B /* UsersSlide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsersSlide.swift; sourceTree = "<group>"; };
+		239BAACB6E231DD2018E009A /* Kanagawa.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Kanagawa.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5652CDDC6C3A2D3D0F806677 /* Kanagawa.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Kanagawa.entitlements; sourceTree = "<group>"; };
+		8F7428BC704B6DA885826F1F /* SlideConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SlideConfiguration.swift; sourceTree = "<group>"; };
+		AE191EC3375893296D9B94A1 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		B351197056B6E38B66A0D2DE /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		BC8F57EF3A13C067FF9798AA /* KanagawaApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KanagawaApp.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		22DC3E43AA0699229F3DF412 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BEB841D0EAD47FCCEA460CE1 /* SlideKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2FAE50BD25FCA2E5CFC29022 /* Slides */ = {
+			isa = PBXGroup;
+			children = (
+				185737D72EA4D06F00913E6B /* TitleSlide.swift */,
+				185737D92EA4DDF100913E6B /* LargeTextSlide.swift */,
+				185737DB2EA4E16900913E6B /* UsersSlide.swift */,
+				180529E92EA4E91B00FB68A7 /* IndexSlide.swift */,
+			);
+			path = Slides;
+			sourceTree = "<group>";
+		};
+		3B8FEC621008F0EF874A8F7D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				239BAACB6E231DD2018E009A /* Kanagawa.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		491D8352249A21FF8B15DE8D /* Kanagawa */ = {
+			isa = PBXGroup;
+			children = (
+				B351197056B6E38B66A0D2DE /* Assets.xcassets */,
+				AE191EC3375893296D9B94A1 /* Info.plist */,
+				5652CDDC6C3A2D3D0F806677 /* Kanagawa.entitlements */,
+				BC8F57EF3A13C067FF9798AA /* KanagawaApp.swift */,
+				8F7428BC704B6DA885826F1F /* SlideConfiguration.swift */,
+				2FAE50BD25FCA2E5CFC29022 /* Slides */,
+			);
+			path = Kanagawa;
+			sourceTree = "<group>";
+		};
+		D74F6306BCAD95E16A13BD6D = {
+			isa = PBXGroup;
+			children = (
+				491D8352249A21FF8B15DE8D /* Kanagawa */,
+				3B8FEC621008F0EF874A8F7D /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C1380B5241B26A2D23339639 /* Kanagawa */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F2C77B05EB1F67B7E725DAF0 /* Build configuration list for PBXNativeTarget "Kanagawa" */;
+			buildPhases = (
+				772B3A6B7649EB428BF12754 /* Sources */,
+				D29DAC1E594E717D0B1BDF10 /* Resources */,
+				22DC3E43AA0699229F3DF412 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Kanagawa;
+			packageProductDependencies = (
+				EBC08C4AFB9355011F8D51E2 /* SlideKit */,
+			);
+			productName = Kanagawa;
+			productReference = 239BAACB6E231DD2018E009A /* Kanagawa.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		823BA7006CEE588ADBE19238 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2610;
+			};
+			buildConfigurationList = 50A5812CDB57E3706AFC3EB8 /* Build configuration list for PBXProject "Kanagawa" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = D74F6306BCAD95E16A13BD6D;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				B2AB8FC99D6E4D238F33EA39 /* XCRemoteSwiftPackageReference "SlideKit" */,
+			);
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C1380B5241B26A2D23339639 /* Kanagawa */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D29DAC1E594E717D0B1BDF10 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9466558E3CB92B02EE9126DE /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		772B3A6B7649EB428BF12754 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				180529EA2EA4E91B00FB68A7 /* IndexSlide.swift in Sources */,
+				185737DA2EA4DDF100913E6B /* LargeTextSlide.swift in Sources */,
+				40E180A0F0D31DFACFBE2980 /* KanagawaApp.swift in Sources */,
+				185737D82EA4D06F00913E6B /* TitleSlide.swift in Sources */,
+				185737DC2EA4E16900913E6B /* UsersSlide.swift in Sources */,
+				4B69BBFEF2A525875B1106EF /* SlideConfiguration.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		790B6832783A4B1C72F571DB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				INFOPLIST_FILE = Kanagawa/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.github.mtj0928.SlideGen.Kanagawa;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		7D9898194BDE6805993E1CD0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				INFOPLIST_FILE = Kanagawa/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.github.mtj0928.SlideGen.Kanagawa;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		8C3798026566834EDE577554 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		ED37BE3738F0860881466F01 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		50A5812CDB57E3706AFC3EB8 /* Build configuration list for PBXProject "Kanagawa" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ED37BE3738F0860881466F01 /* Debug */,
+				8C3798026566834EDE577554 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F2C77B05EB1F67B7E725DAF0 /* Build configuration list for PBXNativeTarget "Kanagawa" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				790B6832783A4B1C72F571DB /* Debug */,
+				7D9898194BDE6805993E1CD0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		B2AB8FC99D6E4D238F33EA39 /* XCRemoteSwiftPackageReference "SlideKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/mtj0928/SlideKit";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.7.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		EBC08C4AFB9355011F8D51E2 /* SlideKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B2AB8FC99D6E4D238F33EA39 /* XCRemoteSwiftPackageReference "SlideKit" */;
+			productName = SlideKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 823BA7006CEE588ADBE19238 /* Project object */;
+}
