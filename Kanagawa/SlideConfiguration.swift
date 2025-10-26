@@ -20,13 +20,143 @@ struct SlideConfiguration {
         UsersSlide()
         LargeTextSlide("でも実際に作るには\nどうすればいいのでしょう？👀")
         LargeTextSlide("今日は簡単に作り方を紹介します💪")
+        // MARK: - 1. 基本
+
         IndexSlide()
-        LargeTextSlide("AAA") 
+        TextSlide("プロジェクトの作り方")
+        SlideGenSlide()
+        SlideGenUsage()
+        DemoStartSlide()
+        ImageSlide(image: Image(.sample))
+
+        TextSlide("基本のコード")
+        CodeSlide(
+            title: "基本のコード",
+            code: """
+            @Slide  // `@Slide`をつけるだけ
+            struct SampleSlide: View {
+                var body: some View {
+                    Text("SlideKitでスライドを作ろう")
+                        .font(.system(size: 82, weight: .bold))
+                        .multilineTextAlignment(.center)
+                        .padding(32)
+                    }
+                }
+            }
+            """
+        )
+        ImageSlide(image: Image(.simpleSampleSlide))
+
+        CodeSlide(
+            title: "箇条書きのスライド",
+            code: """
+            @Slide
+            struct SampleSlide: View {
+                var body: some View {
+                    HeaderSlide("ヘッダー") {
+                        Item("アイテム")
+                        Item("アイテム") {
+                            Item("サブアイテム", accessory: .number(1))
+                            Item("サブアイテム", accessory: .number(2))
+                        }
+                    }
+                }
+            }    
+            """
+        )
+        ImageSlide(image: Image(.headerSlide))
+
+        // Preview
+        CodeSlide(
+            title: "Xcode Previews",
+            code: """
+            #Preview {
+                SlidePreview {
+                    SampleSlide()
+                }
+            }
+            """
+        )
+        ImageSlide(image: Image(.preview))
+        CodeSlide(
+            title: "実装したスライドの追加",
+            code: """
+            struct SlideConfiguration {
+                let slideIndexController = SlideIndexController {
+                    // 実装したスライドをここに追加していく
+                    SampleSlide()
+                    SampleSlide2()
+                    SampleSlide2()
+                }
+            }
+            """
+        )
+        TextSlide("ページ番号")
+        PageSlide()
+
+        TextSlide("段階的な表示")
+        SubstepSlide()
+        CodeSlide(
+            title: "段階的な表示 (1/2)",
+            code: """
+                @Slide
+                struct SubStepSlide: View {
+                    // 段階を表すenumを定義する(これが1つずつ更新される)
+                    enum Substep: Int, PhasedState { 
+                        case first, second, third, fourth
+                        static var initial: Self { .first }
+                    }
+
+                    @Phase var substep: Substep // @Phaseをつけると監視される
+                
+                    var body: some View { ... }
+                }
+                """
+        )
+        CodeSlide(
+            title: "段階的な表示 (2/2)",
+            code: """
+                @Phase var substep: Substep
+                
+                var body: some View {
+                    VStack(alignment: .leading) {
+                        Text("SlideKitでは")
+                        // isAfter関数を使うことで、Viewを出しわける
+                        if substep.isAfter(.second) {
+                            Text("1つのスライドを")
+                        }
+                        ...
+                    }
+                }
+                """
+        )
+        PresenterWindowTitleSlide()
+        ImageSlide(image: Image(.presenterWindow))
+        CodeSlide(
+            title: "発表者ノート",
+            code: """
+                @Slide
+                struct PresenterWindowTitleSlide: View {
+                    var body: some View { ... }
+
+                    var script: String {
+                        \"""
+                        次は発表者ノートです。
+                        実はSlideKitには聴き手には見えない、発表者ノートの機能が
+                        あります。
+                        \"""
+                    }
+                }
+                """
+        )
+
         IndexSlide { substep in
             switch substep {
             case .initial: .first
             case .first: .second
             }
         }
+        ThemeIntroSlide()
+        TextSlide("HeaderStyle")
     }
 }

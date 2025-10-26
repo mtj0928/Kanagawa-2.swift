@@ -19,6 +19,8 @@ struct IndexSlide: View {
         IndexSlideView(substep: resolver(substep))
             .animation(.default, value: substep)
     }
+
+    var shouldHideIndex: Bool { true }
 }
 
 struct IndexSlideView: View {

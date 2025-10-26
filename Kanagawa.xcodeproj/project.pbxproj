@@ -3,14 +3,24 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 63;
+	objectVersion = 70;
 	objects = {
 
 /* Begin PBXBuildFile section */
 		180529EA2EA4E91B00FB68A7 /* IndexSlide.swift in Sources */ = {isa = PBXBuildFile; fileRef = 180529E92EA4E91B00FB68A7 /* IndexSlide.swift */; };
+		1827CF192EAE254900391262 /* PresentationSlide.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1827CF182EAE254900391262 /* PresentationSlide.swift */; };
+		1827CF1B2EAE261200391262 /* PresenterWindowTitleSlide.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1827CF1A2EAE261200391262 /* PresenterWindowTitleSlide.swift */; };
 		185737D82EA4D06F00913E6B /* TitleSlide.swift in Sources */ = {isa = PBXBuildFile; fileRef = 185737D72EA4D06F00913E6B /* TitleSlide.swift */; };
 		185737DA2EA4DDF100913E6B /* LargeTextSlide.swift in Sources */ = {isa = PBXBuildFile; fileRef = 185737D92EA4DDF100913E6B /* LargeTextSlide.swift */; };
 		185737DC2EA4E16900913E6B /* UsersSlide.swift in Sources */ = {isa = PBXBuildFile; fileRef = 185737DB2EA4E16900913E6B /* UsersSlide.swift */; };
+		1859D78C2EA90BF800DDB723 /* SlideGenSlide.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1859D78B2EA90BF800DDB723 /* SlideGenSlide.swift */; };
+		1859D7902EA910CB00DDB723 /* SlideGenUsage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1859D78F2EA910CB00DDB723 /* SlideGenUsage.swift */; };
+		1859D7942EA9142A00DDB723 /* DemoStartSlide.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1859D7932EA9142A00DDB723 /* DemoStartSlide.swift */; };
+		186334FE2EAB1BD300E0BDE6 /* ImageSlide.swift in Sources */ = {isa = PBXBuildFile; fileRef = 186334FD2EAB1BD300E0BDE6 /* ImageSlide.swift */; };
+		186335002EAB1D5800E0BDE6 /* CodeSlide.swift in Sources */ = {isa = PBXBuildFile; fileRef = 186334FF2EAB1D5800E0BDE6 /* CodeSlide.swift */; };
+		186335022EABCDFD00E0BDE6 /* SampleCode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 186335012EABCDFD00E0BDE6 /* SampleCode.swift */; };
+		18DB1CC12EAE123500DA52CD /* PageSlide.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18DB1CC02EAE123500DA52CD /* PageSlide.swift */; };
+		18DB1CC32EAE172D00DA52CD /* SubstepSlide.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18DB1CC22EAE172D00DA52CD /* SubstepSlide.swift */; };
 		40E180A0F0D31DFACFBE2980 /* KanagawaApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC8F57EF3A13C067FF9798AA /* KanagawaApp.swift */; };
 		4B69BBFEF2A525875B1106EF /* SlideConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7428BC704B6DA885826F1F /* SlideConfiguration.swift */; };
 		9466558E3CB92B02EE9126DE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B351197056B6E38B66A0D2DE /* Assets.xcassets */; };
@@ -19,9 +29,19 @@
 
 /* Begin PBXFileReference section */
 		180529E92EA4E91B00FB68A7 /* IndexSlide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IndexSlide.swift; sourceTree = "<group>"; };
+		1827CF182EAE254900391262 /* PresentationSlide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PresentationSlide.swift; sourceTree = "<group>"; };
+		1827CF1A2EAE261200391262 /* PresenterWindowTitleSlide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PresenterWindowTitleSlide.swift; sourceTree = "<group>"; };
 		185737D72EA4D06F00913E6B /* TitleSlide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TitleSlide.swift; sourceTree = "<group>"; };
 		185737D92EA4DDF100913E6B /* LargeTextSlide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LargeTextSlide.swift; sourceTree = "<group>"; };
 		185737DB2EA4E16900913E6B /* UsersSlide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsersSlide.swift; sourceTree = "<group>"; };
+		1859D78B2EA90BF800DDB723 /* SlideGenSlide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SlideGenSlide.swift; sourceTree = "<group>"; };
+		1859D78F2EA910CB00DDB723 /* SlideGenUsage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SlideGenUsage.swift; sourceTree = "<group>"; };
+		1859D7932EA9142A00DDB723 /* DemoStartSlide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoStartSlide.swift; sourceTree = "<group>"; };
+		186334FD2EAB1BD300E0BDE6 /* ImageSlide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageSlide.swift; sourceTree = "<group>"; };
+		186334FF2EAB1D5800E0BDE6 /* CodeSlide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CodeSlide.swift; sourceTree = "<group>"; };
+		186335012EABCDFD00E0BDE6 /* SampleCode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleCode.swift; sourceTree = "<group>"; };
+		18DB1CC02EAE123500DA52CD /* PageSlide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageSlide.swift; sourceTree = "<group>"; };
+		18DB1CC22EAE172D00DA52CD /* SubstepSlide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubstepSlide.swift; sourceTree = "<group>"; };
 		239BAACB6E231DD2018E009A /* Kanagawa.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Kanagawa.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		5652CDDC6C3A2D3D0F806677 /* Kanagawa.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Kanagawa.entitlements; sourceTree = "<group>"; };
 		8F7428BC704B6DA885826F1F /* SlideConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SlideConfiguration.swift; sourceTree = "<group>"; };
@@ -29,6 +49,10 @@
 		B351197056B6E38B66A0D2DE /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		BC8F57EF3A13C067FF9798AA /* KanagawaApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KanagawaApp.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		1827CF1C2EAE4D0600391262 /* Themes */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Themes; sourceTree = "<group>"; };
+/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		22DC3E43AA0699229F3DF412 /* Frameworks */ = {
@@ -46,9 +70,19 @@
 			isa = PBXGroup;
 			children = (
 				185737D72EA4D06F00913E6B /* TitleSlide.swift */,
+				186334FD2EAB1BD300E0BDE6 /* ImageSlide.swift */,
+				18DB1CC22EAE172D00DA52CD /* SubstepSlide.swift */,
+				1827CF1A2EAE261200391262 /* PresenterWindowTitleSlide.swift */,
 				185737D92EA4DDF100913E6B /* LargeTextSlide.swift */,
 				185737DB2EA4E16900913E6B /* UsersSlide.swift */,
+				1827CF182EAE254900391262 /* PresentationSlide.swift */,
 				180529E92EA4E91B00FB68A7 /* IndexSlide.swift */,
+				186335012EABCDFD00E0BDE6 /* SampleCode.swift */,
+				1859D78F2EA910CB00DDB723 /* SlideGenUsage.swift */,
+				1859D78B2EA90BF800DDB723 /* SlideGenSlide.swift */,
+				1859D7932EA9142A00DDB723 /* DemoStartSlide.swift */,
+				186334FF2EAB1D5800E0BDE6 /* CodeSlide.swift */,
+				18DB1CC02EAE123500DA52CD /* PageSlide.swift */,
 			);
 			path = Slides;
 			sourceTree = "<group>";
@@ -70,6 +104,7 @@
 				BC8F57EF3A13C067FF9798AA /* KanagawaApp.swift */,
 				8F7428BC704B6DA885826F1F /* SlideConfiguration.swift */,
 				2FAE50BD25FCA2E5CFC29022 /* Slides */,
+				1827CF1C2EAE4D0600391262 /* Themes */,
 			);
 			path = Kanagawa;
 			sourceTree = "<group>";
@@ -96,6 +131,9 @@
 			buildRules = (
 			);
 			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				1827CF1C2EAE4D0600391262 /* Themes */,
 			);
 			name = Kanagawa;
 			packageProductDependencies = (
@@ -151,11 +189,21 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				18DB1CC12EAE123500DA52CD /* PageSlide.swift in Sources */,
 				180529EA2EA4E91B00FB68A7 /* IndexSlide.swift in Sources */,
+				1827CF192EAE254900391262 /* PresentationSlide.swift in Sources */,
+				186334FE2EAB1BD300E0BDE6 /* ImageSlide.swift in Sources */,
+				186335002EAB1D5800E0BDE6 /* CodeSlide.swift in Sources */,
 				185737DA2EA4DDF100913E6B /* LargeTextSlide.swift in Sources */,
+				186335022EABCDFD00E0BDE6 /* SampleCode.swift in Sources */,
 				40E180A0F0D31DFACFBE2980 /* KanagawaApp.swift in Sources */,
+				1859D78C2EA90BF800DDB723 /* SlideGenSlide.swift in Sources */,
 				185737D82EA4D06F00913E6B /* TitleSlide.swift in Sources */,
 				185737DC2EA4E16900913E6B /* UsersSlide.swift in Sources */,
+				18DB1CC32EAE172D00DA52CD /* SubstepSlide.swift in Sources */,
+				1859D7942EA9142A00DDB723 /* DemoStartSlide.swift in Sources */,
+				1827CF1B2EAE261200391262 /* PresenterWindowTitleSlide.swift in Sources */,
+				1859D7902EA910CB00DDB723 /* SlideGenUsage.swift in Sources */,
 				4B69BBFEF2A525875B1106EF /* SlideConfiguration.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -175,7 +223,7 @@
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
-				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
 				MARKETING_VERSION = 1.0.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.github.mtj0928.SlideGen.Kanagawa;
 				SDKROOT = macosx;
@@ -194,7 +242,7 @@
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
-				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
 				MARKETING_VERSION = 1.0.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.github.mtj0928.SlideGen.Kanagawa;
 				SDKROOT = macosx;
