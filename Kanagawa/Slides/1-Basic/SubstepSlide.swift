@@ -21,7 +21,7 @@ struct SubstepSlide: View {
             }
 
             if substep.isAfter(.fourth) {
-                Text("まさにこのスライドのように！")
+                Text("このスライドのように！")
                     .bold()
                     .foregroundStyle(.red)
             }

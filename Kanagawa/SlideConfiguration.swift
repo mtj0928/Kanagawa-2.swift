@@ -16,8 +16,9 @@ struct SlideConfiguration {
     ///  Add your slides into the trailing closure.
     let slideIndexController = SlideIndexController {
         TitleSlide()
-        LargeTextSlide("SlideKitって最近耳にしますよね")
-        UsersSlide()
+        SlideKitSlide()
+//        UsersSlide()
+        LargeTextSlide("SlideKitを使うとSwiftUIで\nスライドが作れるらしい...🤔")
         LargeTextSlide("でも実際に作るには\nどうすればいいのでしょう？👀")
         LargeTextSlide("今日は簡単に作り方を紹介します💪")
         // MARK: - 1. 基本
@@ -47,6 +48,7 @@ struct SlideConfiguration {
         )
         ImageSlide(image: Image(.simpleSampleSlide))
 
+        TextSlide("箇条書き")
         CodeSlide(
             title: "箇条書きのスライド",
             code: """
@@ -97,7 +99,7 @@ struct SlideConfiguration {
         TextSlide("段階的な表示")
         SubstepSlide()
         CodeSlide(
-            title: "段階的な表示 (1/2)",
+            title: "段階的な表示",
             code: """
                 @Slide
                 struct SubStepSlide: View {
@@ -109,18 +111,9 @@ struct SlideConfiguration {
 
                     @Phase var substep: Substep // @Phaseをつけると監視される
                 
-                    var body: some View { ... }
-                }
-                """
-        )
-        CodeSlide(
-            title: "段階的な表示 (2/2)",
-            code: """
-                @Phase var substep: Substep
-                
-                var body: some View {
-                    VStack(alignment: .leading) {
+                    var body: some View { 
                         Text("SlideKitでは")
+                
                         // isAfter関数を使うことで、Viewを出しわける
                         if substep.isAfter(.second) {
                             Text("1つのスライドを")
@@ -128,6 +121,7 @@ struct SlideConfiguration {
                         ...
                     }
                 }
+                
                 """
         )
         PresenterWindowTitleSlide()
@@ -149,6 +143,15 @@ struct SlideConfiguration {
                 }
                 """
         )
+        HeaderSlide("その他の機能") {
+            Item("PDF出力") {
+                Item("出力できるViewに制限あり")
+            }
+            Item("シンタックスハイライトの対応") {
+                Item("現在はSwiftのみ対応")
+                Item("`mtj0928/SyntaxInk`を使用")
+            }
+        }
 
         IndexSlide { substep in
             switch substep {
@@ -157,6 +160,77 @@ struct SlideConfiguration {
             }
         }
         ThemeIntroSlide()
-        TextSlide("HeaderStyle")
+        TextSlide("HeaderSlideStyle")
+        CodeSlide(
+            title: "HeaderSlideStyle - 定義例",
+            code: """
+            struct SampleHeaderSlideStyle: HeaderSlideStyle {
+                func makeBody(configuration: Configuration) -> some View {
+                    VStack {
+                        configuration.header
+                        configuration.content
+                    }    
+                }
+            }
+            """
+        )
+        CodeSlide(
+            title: "HeaderSlideStyle - 使用例",
+            code: """
+            @Slide
+            struct ThemeSampleSlide: View {
+                var body: some View {
+                    HeaderSlide("Title") {
+                        Item("Item 1")
+                        Item("Item 2")
+                    }
+                    .headerSlideStyle(SampleHeaderSlideStyle())
+                }
+            }
+            """
+        )
+        ImageSlide(image: Image(.headerSlideStyle1))
+
+        CodeSlide(
+            title: "HeaderSlideStyle - 実践例",
+            code: """
+            struct SampleHeaderSlideStyle: HeaderSlideStyle {
+                func makeBody(configuration: Configuration) -> some View {
+                    GeometryReader { proxy in
+                        HStack(spacing: 62) {
+                            configuration.header
+                                .font(.system(size: 64, weight: .bold))
+                                .foregroundStyle(.white)
+                                .frame(
+                                    width: proxy.size.width / 3,
+                                    height: proxy.size.height
+                                )
+                                .background(.red)
+                            VStack(alignment: .leading) {
+                                configuration.content
+                            }
+                        }
+                    }
+                }
+            }
+            
+            """
+        )
+        ImageSlide(image: Image(.headerSlideStyle2))
+        StyleKindSlide()
+
+        IndexSlide { substep in
+            switch substep {
+            case .initial: .second
+            case .first: .third
+            }
+        }
+        LargeTextSlide("SlideKitはあらゆる場合におすすめ？")
+        LargeTextSlide("No🙅‍♂️")
+        LargeTextSlide("SlideKitが活きる発表に使いましょう")
+        ProsSlide()
+        ConsSlide()
+        LargeTextSlide("正直おすすめは全くできません")
+        LargeTextSlide("SwiftUIに慣れている人にとっては\n一つの選択肢になるかも...？")
     }
 }
