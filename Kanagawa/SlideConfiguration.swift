@@ -36,11 +36,10 @@ struct SlideConfiguration {
             code: """
             @Slide  // `@Slide`をつけるだけ
             struct SampleSlide: View {
+            
                 var body: some View {
                     Text("SlideKitでスライドを作ろう")
                         .font(.system(size: 82, weight: .bold))
-                        .multilineTextAlignment(.center)
-                        .padding(32)
                     }
                 }
             }
@@ -48,12 +47,29 @@ struct SlideConfiguration {
         )
         ImageSlide(image: Image(.simpleSampleSlide))
 
+        CodeSlide(
+            title: "実装したスライドの追加",
+            code: """
+            // 自動生成されたファイル
+            struct SlideConfiguration {
+            
+                let slideIndexController = SlideIndexController {
+                    // 実装したスライドをここに追加していく
+                    SampleSlide()
+                    SampleSlide2()
+                    SampleSlide3()
+                }
+            }
+            """
+        )
+
         TextSlide("箇条書き")
         CodeSlide(
             title: "箇条書きのスライド",
             code: """
             @Slide
             struct SampleSlide: View {
+            
                 var body: some View {
                     HeaderSlide("ヘッダー") {
                         Item("アイテム")
@@ -80,19 +96,7 @@ struct SlideConfiguration {
             """
         )
         ImageSlide(image: Image(.preview))
-        CodeSlide(
-            title: "実装したスライドの追加",
-            code: """
-            struct SlideConfiguration {
-                let slideIndexController = SlideIndexController {
-                    // 実装したスライドをここに追加していく
-                    SampleSlide()
-                    SampleSlide2()
-                    SampleSlide2()
-                }
-            }
-            """
-        )
+
         TextSlide("ページ番号")
         PageSlide()
 
@@ -225,12 +229,17 @@ struct SlideConfiguration {
             case .first: .third
             }
         }
+        ProsSlide()
+        ConsSlide()
         LargeTextSlide("SlideKitはあらゆる場合におすすめ？")
         LargeTextSlide("No🙅‍♂️")
         LargeTextSlide("SlideKitが活きる発表に使いましょう")
-        ProsSlide()
-        ConsSlide()
-        LargeTextSlide("正直おすすめは全くできません")
         LargeTextSlide("SwiftUIに慣れている人にとっては\n一つの選択肢になるかも...？")
+
+        HeaderSlide("まとめ") {
+            Item("SlideKitを使うとSwiftUIでスライドが作れる")
+            Item("実装すれば大体のことはなんでもできる")
+            Item("実装するコストは大きい")
+        }
     }
 }

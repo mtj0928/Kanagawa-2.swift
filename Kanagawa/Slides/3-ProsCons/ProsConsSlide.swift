@@ -9,7 +9,7 @@ struct ProsSlide: View {
             VStack(alignment: .leading, spacing: 60) {
                 Item("スライドの中にデモを埋め込み、シームレスにデモができる") {
                     Item("ピアノのUIをスライドに配置")
-                    Item("カメラでのリアルタイムに撮影")
+                    Item("カメラでのリアルタイムな撮影")
                 }
 
                 Item("インタラクティブなスライドが作れる")

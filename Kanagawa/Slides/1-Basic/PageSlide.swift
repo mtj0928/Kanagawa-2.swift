@@ -3,10 +3,14 @@ import SlideKit
 
 @Slide
 struct PageSlide: View {
+    enum Substep: Int, PhasedState {
+        case initial, second
+    }
+
+    @Phase var substep: Substep
+
     var body: some View {
-        CodeSlide(
-            title: "ページ番号の表示/非表示ができる",
-            code: """
+        let code = substep == .initial ? "" : """
             @Slide
             struct SampleSlide: View {
                 var body: some View { ... }
@@ -14,9 +18,13 @@ struct PageSlide: View {
                 var shouldHideIndex: Bool { 
                     false // デフォルトはtrue
                 }
-            }        
+            }
             """
+        CodeSlide(
+            title: "ページ番号の表示/非表示ができる",
+            code: code
         )
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
         .overlay(alignment: .bottomTrailing) {
             Path { path in
                 path.move(to: .zero)
