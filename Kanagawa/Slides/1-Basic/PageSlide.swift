@@ -25,18 +25,26 @@ struct PageSlide: View {
             code: code
         )
         .frame(maxWidth: .infinity, maxHeight: .infinity)
-        .overlay(alignment: .bottomTrailing) {
+        .overlay(alignment: .bottom) {
             Path { path in
-                path.move(to: .zero)
-                path.addLine(to: CGPoint(x: 120, y: 120))
-                path.move(to: CGPoint(x: 120, y: 120))
+                path.move(to: CGPoint(x: 60, y: 0))
+                path.addLine(to: CGPoint(x: 60, y: 120))
+                path.move(to: CGPoint(x: 60, y: 120))
 
-                let baseAngle = Double.pi * 3 / 4
-                let diffAngle = Double.pi * 1 / 6
-                path.addLine(to: CGPoint(x: 120 + 40 * cos(baseAngle - diffAngle), y: 120 - 40 * sin(baseAngle - diffAngle)))
+                path.addLine(
+                    to: CGPoint(
+                        x: 60 - 20,
+                        y: 120 - 40
+                    )
+                )
 
-                path.move(to: CGPoint(x: 120, y: 120))
-                path.addLine(to: CGPoint(x: 120 + 40 * cos(baseAngle + diffAngle), y: 120 - 40 * sin(baseAngle + diffAngle)))
+                path.move(to: CGPoint(x: 60, y: 120))
+                path.addLine(
+                    to: CGPoint(
+                        x: 60 + 20,
+                        y: 120 - 40
+                    )
+                )
             }
             .stroke(style: StrokeStyle(lineWidth: 8, lineCap: .round, lineJoin: .round))
             .foregroundStyle(.red)
@@ -46,8 +54,19 @@ struct PageSlide: View {
     }
 }
 
+struct CustomPageIndex: IndexStyle {
+    func makeBody(configuration: Configuration) -> some View {
+        Text("\(configuration.slideIndexController.currentIndex)")
+            .foregroundColor(.gray)
+            .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .bottom)
+            .font(.system(size: 30))
+            .padding()
+    }
+}
+
 #Preview {
     SlidePreview {
         PageSlide()
     }
+    .indexStyle(CustomPageIndex())
 }

@@ -19,6 +19,7 @@ struct KanagawaApp: App {
         SlideRouterView(slideIndexController: Self.configuration.slideIndexController)
             .background(.white)
             .foregroundColor(.black)
+            .indexStyle(CustomPageIndex())
     }
 
     var body: some Scene {

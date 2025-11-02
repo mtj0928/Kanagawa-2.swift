@@ -6,6 +6,7 @@ import SwiftSyntaxInk
 struct CodeSlide: View {
     var title: String
     var code: String
+    var shouldHideIndex: Bool = false
 
     var body: some View {
         GeometryReader { proxy in

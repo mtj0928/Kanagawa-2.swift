@@ -16,6 +16,8 @@ struct TitleSlide: View {
         .background(.blue.gradient)
         .allowsHitTesting(false)
     }
+
+    var shouldHideIndex: Bool { true }
 }
 
 #Preview {

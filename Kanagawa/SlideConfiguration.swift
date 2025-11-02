@@ -17,8 +17,8 @@ struct SlideConfiguration {
     let slideIndexController = SlideIndexController {
         TitleSlide()
         SlideKitSlide()
-//        UsersSlide()
         LargeTextSlide("SlideKitを使うとSwiftUIで\nスライドが作れるらしい...🤔")
+        UsersSlide()
         LargeTextSlide("でも実際に作るには\nどうすればいいのでしょう？👀")
         LargeTextSlide("今日は簡単に作り方を紹介します💪")
         // MARK: - 1. 基本
@@ -126,7 +126,8 @@ struct SlideConfiguration {
                     }
                 }
                 
-                """
+                """,
+            shouldHideIndex: true
         )
         PresenterWindowTitleSlide()
         ImageSlide(image: Image(.presenterWindow))
@@ -218,7 +219,8 @@ struct SlideConfiguration {
                 }
             }
             
-            """
+            """,
+            shouldHideIndex: true
         )
         ImageSlide(image: Image(.headerSlideStyle2))
         StyleKindSlide()
